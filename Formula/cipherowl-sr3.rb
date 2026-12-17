@@ -1,27 +1,27 @@
 class CipherowlSr3 < Formula
   desc "CLI for CipherOwl address screening, risk reasoning, and reporting"
   homepage "https://github.com/cipherowl-ai/cipherowl-sr3"
-  version "2026.28.0"
+  version "2026.29.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/cipherowl-ai/cipherowl-sr3/releases/download/2026.28.0/cipherowl-sr3-darwin-arm64"
-      sha256 "fefa42e2619b981976847ecc0a5de5ab447f602ea621ff1c10faac99747c286f"
+      url "https://github.com/cipherowl-ai/cipherowl-sr3/releases/download/2026.29.0/cipherowl-sr3-darwin-arm64"
+      sha256 "4959302fcb5077d5f70dbe07a73be6cd50c725c61d09d4bc8579a1a754d13c93"
     end
     on_intel do
-      url "https://github.com/cipherowl-ai/cipherowl-sr3/releases/download/2026.28.0/cipherowl-sr3-darwin-amd64"
-      sha256 "4ef57966f1b4fd1138ace1cb7a03438a42472bd81a93998ed03ee4dc806e10d9"
+      url "https://github.com/cipherowl-ai/cipherowl-sr3/releases/download/2026.29.0/cipherowl-sr3-darwin-amd64"
+      sha256 "293cf579278351216947648030ed69cdbcffcf395dbfa33960b66e421345e37a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cipherowl-ai/cipherowl-sr3/releases/download/2026.28.0/cipherowl-sr3-linux-arm64"
-      sha256 "e807a39a4b3974d6e986571531e0888c5ee02bb6010335837effe2752dcc92aa"
+      url "https://github.com/cipherowl-ai/cipherowl-sr3/releases/download/2026.29.0/cipherowl-sr3-linux-arm64"
+      sha256 "9134e6af1766d8586a54db607a23e817ce1383c16618429749389e4e53743c26"
     end
     on_intel do
-      url "https://github.com/cipherowl-ai/cipherowl-sr3/releases/download/2026.28.0/cipherowl-sr3-linux-amd64"
-      sha256 "a0d1903c2002baaf80b6f8659f096932cfd9109b809c9bda08c5cd7cc8891fb8"
+      url "https://github.com/cipherowl-ai/cipherowl-sr3/releases/download/2026.29.0/cipherowl-sr3-linux-amd64"
+      sha256 "c7f5edc5f9cae698954664ad7a3c95df773708b034eaf0972f60195f387cb0a4"
     end
   end
 
